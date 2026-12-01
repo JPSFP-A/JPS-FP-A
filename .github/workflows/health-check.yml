@@ -8,6 +8,9 @@ on:
     # 0 12 * * 1-5 = 12:00 UTC weekdays = 08:00 Jamaica (UTC-5)
     - cron: '0 12 * * 1-5'
 
+permissions:
+  contents: read
+
 jobs:
   health-check:
     runs-on: ubuntu-latest
